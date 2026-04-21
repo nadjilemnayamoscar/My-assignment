@@ -1,0 +1,11 @@
+com\example\UserManagement\controller\UserController.class
+com\example\UserManagement\service\LocationService$1.class
+com\example\UserManagement\UserManagementApplication.class
+com\example\UserManagement\model\User.class
+com\example\UserManagement\service\UserSerivce.class
+com\example\UserManagement\controller\LocationController.class
+com\example\UserManagement\model\Location.class
+com\example\UserManagement\service\LocationService.class
+com\example\UserManagement\model\LocationType.class
+com\example\UserManagement\repository\UserRepository.class
+com\example\UserManagement\repository\LocationRepository.class
